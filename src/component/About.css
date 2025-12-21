@@ -1,0 +1,15 @@
+.learn {
+  opacity: 0;
+  animation: slideIn 3s ease forwards;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}

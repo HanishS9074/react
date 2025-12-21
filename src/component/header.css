@@ -1,0 +1,32 @@
+.heading{
+    opacity: 0;
+    animation: myAnimation  3s ease-in-out forwards;
+    
+}
+
+@keyframes myAnimation{
+    from{
+        transform: translateX(100);
+        opacity: 0;
+    }
+
+    to{
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.divAnimation{
+    animation: divAnimation 2s infinite;
+}
+
+/* .divAnimation::after{
+    width: 50%;
+    background-color: white;
+} */
+
+@keyframes identifier {
+    0% {background-color: white;}
+    100% {background-color: red;}
+
+}
